@@ -1,0 +1,16 @@
+{
+  "name": "sitedeconstrucaoferramentas",
+  "version": "1.0.0",
+  "description": "E-commerce landing page for construction tools and materials",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecommerce",
+    "tools",
+    "construction"
+  ],
+  "author": "",
+  "license": "ISC"
+}

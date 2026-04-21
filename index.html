@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ObraTech - Tudo para sua Construção</title>
+    <meta name="description" content="A melhor loja de ferramentas, materiais de construção, hidráulica e elétrica. Entrega rápida e qualidade garantida para sua obra.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container flex-between">
+            <span class="top-bar-text"><i class="ph ph-truck"></i> Frete Grátis em compras acima de R$ 499</span>
+            <div class="top-bar-links">
+                <a href="#support">Suporte</a>
+                <a href="#track">Rastrear Pedido</a>
+                <button id="theme-toggle" aria-label="Mudar Tema">
+                    <i class="ph ph-moon"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <a href="#" class="logo">
+                <i class="ph-fill ph-hard-hat"></i>
+                <span>Obra<strong>Tech</strong></span>
+            </a>
+
+            <div class="search-container">
+                <input type="text" placeholder="Buscar ferramentas, materiais, marcas...">
+                <button aria-label="Pesquisar"><i class="ph ph-magnifying-glass"></i></button>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#account" class="icon-link">
+                    <i class="ph ph-user"></i>
+                    <span class="icon-text">Entrar</span>
+                </a>
+                <a href="#cart" class="icon-link cart-icon">
+                    <i class="ph ph-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                    <span class="icon-text">Carrinho</span>
+                </a>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+        <div class="bottom-nav">
+            <div class="container">
+                <ul class="nav-links">
+                    <li><a href="#power-tools">Ferramentas Elétricas</a></li>
+                    <li><a href="#hand-tools">Ferramentas Manuais</a></li>
+                    <li><a href="#materials">Materiais Básicos</a></li>
+                    <li><a href="#electrical">Elétrica</a></li>
+                    <li><a href="#plumbing">Hidráulica</a></li>
+                    <li><a href="#safety">EPI e Segurança</a></li>
+                    <li class="sale-link"><a href="#promotions">Ofertas %</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Tudo o que você precisa<br>para sua obra ou reforma</h1>
+            <p>A maior variedade de ferramentas e materiais com a qualidade que os profissionais exigem e os melhores preços do mercado.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Comprar Agora <i class="ph ph-arrow-right"></i></a>
+                <a href="#categories" class="btn btn-outline">Ver Categorias</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Advantages -->
+    <section class="advantages container">
+        <div class="adv-card">
+            <div class="adv-icon"><i class="ph ph-lightning"></i></div>
+            <div class="adv-text">
+                <h3>Entrega Rápida</h3>
+                <p>Receba em até 24h na sua obra</p>
+            </div>
+        </div>
+        <div class="adv-card">
+            <div class="adv-icon"><i class="ph ph-shield-check"></i></div>
+            <div class="adv-text">
+                <h3>Qualidade Garantida</h3>
+                <p>Produtos com garantia de fábrica</p>
+            </div>
+        </div>
+        <div class="adv-card">
+            <div class="adv-icon"><i class="ph ph-medal"></i></div>
+            <div class="adv-text">
+                <h3>Marcas Confiáveis</h3>
+                <p>As melhores marcas do mercado</p>
+            </div>
+        </div>
+        <div class="adv-card">
+            <div class="adv-icon"><i class="ph ph-arrow-u-up-left"></i></div>
+            <div class="adv-text">
+                <h3>Devolução Fácil</h3>
+                <p>Trocas e devoluções sem complicação</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section-padding section-bg">
+        <div class="container">
+            <h2 class="section-title">Explore por <span>Categorias</span></h2>
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="ph ph-wrench"></i></div>
+                    <h3>Ferramentas Manuais</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="ph ph-plugs-connected"></i></div>
+                    <h3>Ferramentas Elétricas</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="ph ph-wall"></i></div>
+                    <h3>Materiais Básicos</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="ph ph-lightbulb"></i></div>
+                    <h3>Elétrica</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="ph ph-drop"></i></div>
+                    <h3>Hidráulica</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="ph ph-mask-face"></i></div>
+                    <h3>Segurança (EPI)</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="section-padding container">
+        <div class="section-header flex-between">
+            <h2 class="section-title">Produtos em <span>Destaque</span></h2>
+            <a href="#" class="view-all">Ver todos <i class="ph ph-caret-right"></i></a>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-badge discount">-15%</div>
+                <div class="product-img">
+                    <!-- Placeholder image matching construction vibe -->
+                    <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&q=80&w=400&h=400" alt="Furadeira de Impacto">
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i>
+                        <span>(4.8)</span>
+                    </div>
+                    <h3 class="product-title">Furadeira de Impacto 710W Profissional</h3>
+                    <div class="product-price">
+                        <span class="old-price">R$ 359,90</span>
+                        <span class="current-price">R$ 299,90</span>
+                    </div>
+                    <button class="btn btn-add-cart">Adicionar <i class="ph ph-shopping-cart"></i></button>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&q=80&w=400&h=400" alt="Caixa de Ferramentas">
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph ph-star"></i>
+                        <span>(4.0)</span>
+                    </div>
+                    <h3 class="product-title">Caixa de Ferramentas Metálica 5 Gavetas</h3>
+                    <div class="product-price">
+                        <span class="current-price">R$ 189,90</span>
+                    </div>
+                    <button class="btn btn-add-cart">Adicionar <i class="ph ph-shopping-cart"></i></button>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-badge bestseller">Mais Vendido</div>
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&q=80&w=400&h=400" alt="Serra Circular">
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        <span>(5.0)</span>
+                    </div>
+                    <h3 class="product-title">Serra Circular 1400W Disco 7.1/4"</h3>
+                    <div class="product-price">
+                        <span class="old-price">R$ 499,90</span>
+                        <span class="current-price">R$ 449,90</span>
+                    </div>
+                    <button class="btn btn-add-cart">Adicionar <i class="ph ph-shopping-cart"></i></button>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1620021603525-4602f3bc173b?auto=format&fit=crop&q=80&w=400&h=400" alt="Capacete de Segurança">
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph ph-star"></i>
+                        <span>(4.2)</span>
+                    </div>
+                    <h3 class="product-title">Capacete de Segurança EPI com Jugular</h3>
+                    <div class="product-price">
+                        <span class="current-price">R$ 45,00</span>
+                    </div>
+                    <button class="btn btn-add-cart">Adicionar <i class="ph ph-shopping-cart"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section id="promotions" class="container section-padding">
+        <div class="promo-grid">
+            <div class="promo-banner bg-dark">
+                <div class="promo-content">
+                    <span class="tag">Combo Especial</span>
+                    <h3>Kit Elétrica <span>Básico</span></h3>
+                    <p>Fios, disjuntores e tomadas com 20% OFF.</p>
+                    <a href="#" class="btn btn-primary btn-sm">Ver Combo</a>
+                </div>
+            </div>
+            <div class="promo-banner bg-orange">
+                <div class="promo-content">
+                    <span class="tag">Liquidação</span>
+                    <h3>Saldão de <span>Pisos</span></h3>
+                    <p>Porcelanatos e cerâmicas até durar o estoque.</p>
+                    <a href="#" class="btn btn-dark btn-sm">Aproveitar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section id="brands" class="section-bg section-padding text-center">
+        <div class="container">
+            <h2 class="section-title">Marcas <span>Parceiras</span></h2>
+            <p class="subtitle">Trabalhamos apenas com marcas consagradas no mercado.</p>
+            <div class="brands-flex">
+                <div class="brand-item"><i class="ph-fill ph-hexagon"></i> <span>BrandA</span></div>
+                <div class="brand-item"><i class="ph-fill ph-triangle"></i> <span>ToolMaster</span></div>
+                <div class="brand-item"><i class="ph-fill ph-square"></i> <span>BuildPro</span></div>
+                <div class="brand-item"><i class="ph-fill ph-circle"></i> <span>SafeEq</span></div>
+                <div class="brand-item"><i class="ph-fill ph-octagon"></i> <span>PrimeMat</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIY Content -->
+    <section id="diy" class="section-padding container">
+        <div class="section-header flex-between">
+            <h2 class="section-title">Dicas e <span>Faça Você Mesmo</span></h2>
+            <a href="#" class="view-all">Ver Blog <i class="ph ph-caret-right"></i></a>
+        </div>
+        <div class="diy-grid">
+            <article class="diy-card">
+                <div class="diy-img">
+                    <img src="https://images.unsplash.com/photo-1517581177682-a085bc7fcb10?auto=format&fit=crop&q=80&w=600&h=400" alt="Uso de ferramentas">
+                </div>
+                <div class="diy-content">
+                    <span class="diy-category">Segurança</span>
+                    <h3>Como usar ferramentas elétricas com segurança</h3>
+                    <p>Guia essencial para evitar acidentes na sua obra ou projeto caseiro.</p>
+                    <a href="#" class="read-more">Ler mais <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="diy-card">
+                <div class="diy-img">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=600&h=400" alt="Reparos em casa">
+                </div>
+                <div class="diy-content">
+                    <span class="diy-category">Reparos</span>
+                    <h3>5 Reparos residenciais básicos que você pode fazer</h3>
+                    <p>Economize dinheiro resolvendo pequenos problemas hidráulicos e elétricos.</p>
+                    <a href="#" class="read-more">Ler mais <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="diy-card">
+                <div class="diy-img">
+                    <img src="https://images.unsplash.com/photo-1534398079543-7ae6d016b86a?auto=format&fit=crop&q=80&w=600&h=400" alt="Tintas">
+                </div>
+                <div class="diy-content">
+                    <span class="diy-category">Acabamento</span>
+                    <h3>Como escolher a tinta certa para cada ambiente</h3>
+                    <p>Acrílica, esmalte, epóxi? Descubra a melhor opção para sua parede.</p>
+                    <a href="#" class="read-more">Ler mais <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="section-bg section-padding">
+        <div class="container text-center">
+            <h2 class="section-title">O que dizem nossos <span>Clientes</span></h2>
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <div class="review-rating">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="review-text">"Comprei todo o material para a reforma da minha cozinha aqui. Entrega muito rápida e o suporte pelo WhatsApp me ajudou a escolher a melhor argamassa."</p>
+                    <div class="review-author">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Carlos M.">
+                        <div>
+                            <h4>Carlos M.</h4>
+                            <span>Mestre de Obras</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-rating">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="review-text">"Ótima variedade de ferramentas. A furadeira chegou em perfeito estado e o preço estava imbatível. Com certeza voltarei a comprar."</p>
+                    <div class="review-author">
+                        <img src="https://i.pravatar.cc/150?img=5" alt="Ana Paula">
+                        <div>
+                            <h4>Ana Paula</h4>
+                            <span>Arquiteta</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="final-cta">
+        <div class="container text-center">
+            <h2>Pronto para iniciar seu projeto?</h2>
+            <p>Faça seu orçamento sem compromisso ou compre agora com 10% de desconto na primeira compra (Cupom: OBRA10).</p>
+            <a href="#products" class="btn btn-primary btn-lg">Começar Compras</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="ph-fill ph-hard-hat"></i>
+                    <span>Obra<strong>Tech</strong></span>
+                </a>
+                <p>A sua parceira definitiva em materiais de construção e ferramentas de alta performance.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-youtube-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Departamentos</h3>
+                <ul>
+                    <li><a href="#">Ferramentas</a></li>
+                    <li><a href="#">Materiais Básicos</a></li>
+                    <li><a href="#">Pisos e Revestimentos</a></li>
+                    <li><a href="#">Elétrica e Iluminação</a></li>
+                    <li><a href="#">Hidráulica</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Suporte</h3>
+                <ul>
+                    <li><a href="#">Central de Atendimento</a></li>
+                    <li><a href="#">Política de Trocas</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Rastreamento</a></li>
+                    <li><a href="#">Dúvidas Frequentes</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Fale Conosco</h3>
+                <ul class="contact-info">
+                    <li><i class="ph ph-whatsapp-logo"></i> (11) 99999-9999</li>
+                    <li><i class="ph ph-envelope-simple"></i> contato@obratech.com.br</li>
+                    <li><i class="ph ph-map-pin"></i> Av. das Construções, 1000 - SP</li>
+                </ul>
+                <div class="safe-checkout">
+                    <h4>Pagamento Seguro</h4>
+                    <div class="payment-icons">
+                        <i class="ph ph-credit-card"></i>
+                        <i class="ph ph-barcode"></i>
+                        <i class="ph ph-bank"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 ObraTech. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20or%C3%A7amento!" target="_blank" class="whatsapp-btn" aria-label="Fale conosco no WhatsApp">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
